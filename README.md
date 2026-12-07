@@ -1,5 +1,10 @@
 # TorchStore
 
+> [!WARNING]
+> TorchStore is in maintenance mode. Only bug fixes are accepted; please reach
+> out by opening an [issue](https://github.com/meta-pytorch/torchstore/issues)
+> before adding new features.
+
 Distributed, asynchronous tensor storage for PyTorch, built on [Monarch](https://github.com/meta-pytorch/monarch).
 
 TorchStore makes it easy to share tensors and model weights across distributed processes. Store and retrieve PyTorch tensors (including DTensors and arbitrary Python objects), exchange `state_dict`s between actors for workflows like reinforcement learning weight sync, and reshard data across different device meshes — all with automatic transport selection that picks the fastest available path based on topology and hardware availability.
@@ -13,14 +18,6 @@ Key Features:
 - **Configurable storage strategies** — `LocalRankStrategy` (per-rank volumes), `HostStrategy` (per-host), extensible for your specific use case
 
 > **Note:** TorchStore supports both Monarch-native launches and SPMD entry points (`torchrun` / `torchx`). See [SPMD Usage](#spmd-usage-torchrun--torchx) below for the latter.
-
-
-> ⚠️ **Early Development Warning** TorchStore is currently in an experimental
-> stage. You should expect bugs, incomplete features, and APIs that may change
-> in future versions. The project welcomes bugfixes, but to make sure things are
-> well coordinated you should discuss any significant change before starting the
-> work. It's recommended that you signal your intention to contribute in the
-> issue tracker, either by filing a new issue or by claiming an existing one.
 
 ## Installation
 
