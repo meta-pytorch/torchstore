@@ -23,11 +23,12 @@ Key Features:
 
 ### uv (Recommended)
 ```bash
-uv venv --python 3.12
-source .venv/bin/activate
-
 git clone git@github.com:meta-pytorch/torchstore.git
 cd torchstore
+
+# Create the environment inside the checkout: `uv sync` installs into ./.venv.
+uv venv --python 3.12
+source .venv/bin/activate
 
 # Core development install.
 uv sync --extra dev
